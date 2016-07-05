@@ -7,4 +7,4 @@ SLDC stands for **S**egment **L**ocate **D**ispatch **C**lassify. This framework
 
 # Contributors
 
-The workflow was first imagined by Jean-Michel Begon ([jm-begon](https://github.com/jm-begon)).
+The idea behind the framework was first imagined by Jean-Michel Begon ([jm-begon](https://github.com/jm-begon)).
