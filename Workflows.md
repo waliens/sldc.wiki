@@ -1,5 +1,3 @@
-# Workflows
-
 A workflow is an algorithm that, given an image as input, extracts the object of interest it contains and their associated label/class (and possibly other information). The framework defines two generic workflows:
 
 * *SLDC workflow*: a workflow using a multi-stage procedure to extract objects and their labels
