@@ -1,5 +1,3 @@
-# Single workflow example
-
 This section presents two toy examples illustrating how to use the framework. 
 
 When applying the framework, the first thing to do is to define the image representation. In this case, one can use a common representation for both examples. 
