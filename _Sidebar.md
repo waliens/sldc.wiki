@@ -5,5 +5,5 @@
 * [Chaining](https://github.com/waliens/sldc/wiki/Chaining)
 
 # Examples
-* [Single workflow](https://github.com/waliens/sldc/wiki/Example1SingleWorkflow)
-* [Workflow chain](https://github.com/waliens/sldc/wiki/Example2WorkflowChain)
+* [Single workflow](https://github.com/waliens/sldc/wiki/Example-1-:-single-workflow)
+* [Workflow chain](https://github.com/waliens/sldc/wiki/Example-2-:-workflow-chain)
