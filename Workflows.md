@@ -11,8 +11,26 @@ SLDC stands for **S**egment **L**ocate **D**ispatch **C**lassify which is the mu
 
 ![SLDCWorkflow](https://github.com/waliens/masterthesis/blob/master/image/SLDCWorkflow.png?raw=true)
 
+Required components:
+
+* ***Segment***: an instance of `Segmenter` 
+* ***Dispatch***: either a user-defined instance of `Dispatcher` or a `RuleBasedDispatcher` (the former doesn't need to be built explicitely, see [Builders](http://github.com/waliens/sldc/wiki/Builders))
+* ***Classify***: one classifier per possible dispatch. Each must be an instance of `PolygonClassifier`
+
+Generated information for each object:
+
+* `polygons` (`polygon`): encodes the shape and location of the object 
+* `labels` (`label`): label/class associated to the object
+* `dispatches` (`dispatch`): dispatching label for this object (in case of a rule-based dispatcher, it is the label of the rule)
+* `probas` (`proba`): probability for this label to be the true label
+
 ## SSLWorkflow
 
 SSL stands for **S**emantic **S**egment **L**ocate which are the steps applied by the workflow. Especially, the detection and classification is implemented by an end-to-end semantic segmenation procedure.
 
 ![SSLWorkflow](https://github.com/waliens/masterthesis/blob/master/image/SSLWorkflow.png?raw=true)
+
+Generated information for each object:
+
+* `polygons` (`polygon`): encodes the shape and location of the object 
+* `labels` (`label`): label/class associated to the object
