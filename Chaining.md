@@ -10,8 +10,8 @@ Required components:
 
 - a _first_ `Workflow`
 - _n_ workflow executors (_n ≥ 0_). An executor is made up of:
-  - a `PolygonFilter`: see [below](#polygonfilter)
   - a `Workflow`: see [wiki page](https://github.com/waliens/sldc/wiki/Workflows)
+  - _(optional)_ a `PolygonFilter`: see [below](#polygonfilter)
   - _(optional)_ a _label_ for readability  
 
 ```python
