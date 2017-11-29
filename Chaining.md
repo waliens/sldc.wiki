@@ -13,12 +13,7 @@ As for the `WorkflowBuilder`, the `WorkflowChainBuilder` provides a set of metho
 Required components:
 
 - a _first_ `Workflow`
-- _n_ workflow executors (_n ≥ 0_). An executor is made up of:
-  - a `Workflow`: see [wiki page](https://github.com/waliens/sldc/wiki/Workflows)
-  - _(optional)_ a `PolygonFilter`: see [below](#polygonfilter) (`DefaultFilter` by default)
-  - _(optional)_ a _label_ for readability  
-
-![workflow chain](https://github.com/waliens/masterthesis/blob/master/image/PolygonFilter.png?raw=true)
+- _n_ workflow executors (_n ≥ 0_): see [below](#workflowexecutor)
 
 Building a chain: 
 ```python
@@ -36,6 +31,19 @@ chain = chain_builder.get()
 image = # create image 
 chain_info = chain.process(image)
 ```
+
+## WorkflowExecutor
+
+A `WorkflowExecutor` is an object that, given a set of polygons detected by previous stage of a chain, will execute a workflow on crops of those (possibly filtered) polygons. 
+
+An executor is made up of:
+- a `Workflow`: see [wiki page](https://github.com/waliens/sldc/wiki/Workflows)
+- _(optional)_ a `PolygonFilter`: see [below](#polygonfilter) (`DefaultFilter` by default)
+- _(optional)_ a _label_ for readability  
+
+Workflow executors does not have to be built explicitely when building a chain: the method `add_executor` can be used instead.
+
+![workflow chain](https://github.com/waliens/masterthesis/blob/master/image/PolygonFilter.png?raw=true)
 
 ## PolygonFilter
 
