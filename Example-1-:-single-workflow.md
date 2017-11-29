@@ -115,8 +115,6 @@ Output of the script:
 
 ```logs
 [pid:012048][2017-11-29T16:19:31.794986][INFO ] SLDCWorkflow : start segment/locate.
-Self-intersection[1472 503]
-Self-intersection[1525 503]
 [pid:012048][2017-11-29T16:19:32.641947][INFO ] SLDCWorkflow : end segment/locate.
 [pid:012048][2017-11-29T16:19:32.641947][INFO ] SLDCWorkflow : 81 tile(s) processed in 0.8470055087450934 s.
 [pid:012048][2017-11-29T16:19:32.641947][INFO ] SLDCWorkflow : 18 polygon(s) found on those tiles.
